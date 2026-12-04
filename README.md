@@ -1,26 +1,28 @@
-# Hi, I'm Amir 👋
+## Hi there 👋 my name is Amir
 
-I build visual, beginner-friendly courses for robotics, computer vision, and
-control systems. Each course moves from intuition and core mathematics to
-runnable examples and a practical project.
 
-## Courses
 
-| Course | What you learn |
-| --- | --- |
-| [Visual Neural Networks](https://github.com/amire2000/visual_neural_networks) | CNNs, modern vision, and PyTorch from first principles |
-| [Drone Video Stabilization](https://github.com/amire2000/visual_stabilize) | Classical camera-motion estimation for UAV tracking |
-| [Kalman Filter: Zero to Hero](https://github.com/amire2000/kalman_filter_from_zero_to_hero) | Filtering, prediction, and nonlinear motion tracking |
-| [ADRC Controller](https://github.com/amire2000/adrc_controller) | Active disturbance rejection from physical models to drone control |
-| [C++ Labs](https://github.com/amire2000/cpp_labs) | C++20, CMake, VS Code, testing, and debugging |
-| [Siamese Tracking](https://github.com/amire2000/learn_siam_mask) | Image tensors, SiamMask, and visual object tracking |
+I have been working in robotics since 2020 , developing expertise in hardware and software for robotics systems, Currently I am focused on ROS2 base system.
 
-## Current focus
+   -  🧠  I'm learning how to use rinforcment learning for control system
+   -  🔭 I’m currently working on robot powerd by ROS2 with navigation and perception
+   -  ⚡ Fact: Slow is smooth, smooth is fast, Writing clean, well-structured code prevents errors, making debugging and scaling easier in the long run.
+   -  💬 Ask me about ROS2 
 
-- Classical computer vision before learned methods
-- Robust estimation for moving cameras and noisy sensors
-- Reproducible examples that connect equations to working code
-- ROS 2 and drone robotics systems
 
-Browse the [full repository collection](https://github.com/amire2000?tab=repositories)
-to see supporting experiments and labs.
+## 🛠️ Skills
+
+<p align="left"> 
+    <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/c2db095c-9d44-4ee1-9299-24ee57ec8610" />
+    <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
+    <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
+    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
+    <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
+    <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> 
+    <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
+    
+</p>
+
+## Socials
+<a href="https://linkedin.com/in/amir-engel-5391971ba" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="amir-engel-5391971ba" height="30" width="40" /></a>
+
